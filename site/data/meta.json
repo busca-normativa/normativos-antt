@@ -1,20 +1,20 @@
 {
-  "atualizadoEm": "2026-12-02T08:56:20.652Z",
+  "atualizadoEm": "2026-12-03T13:36:00.068Z",
   "ultimaColetaCompleta": "2026-11-15T18:28:45.854Z",
   "modo": "incremental",
-  "duracaoSegundos": 2877,
-  "total": 44788,
+  "duracaoSegundos": 2977,
+  "total": 44822,
   "porTipo": {
-    "Decisão": 5008,
-    "Portaria": 7569,
-    "Deliberação": 11056,
-    "Voto": 1651,
+    "Voto": 1652,
+    "Decisão": 5036,
+    "Portaria": 7570,
+    "Comunicado": 29,
+    "Deliberação": 11060,
     "Aviso": 169,
     "Tomada de Subsídio": 106,
     "Voto Vista": 41,
     "Resolução": 6449,
     "Reunião Participativa": 130,
-    "Comunicado": 28,
     "Leilão / Concessão": 9,
     "Audiência Pública": 229,
     "DPS": 5,
@@ -33,7 +33,7 @@
     "Súmula": 3,
     "Portaria Complementar": 16,
     "Lei": 14,
-    "Norma Técnica": 806,
+    "Norma Técnica": 805,
     "Ofício Circular": 2,
     "Regulamento": 9,
     "Plano de Fiscalização": 4,
@@ -54,17 +54,17 @@
     "Relatório do Verificador (mensal)": 30
   },
   "porSetor": {
-    "R": 22090,
-    "G": 16730,
-    "F": 2398,
-    "P": 3128,
-    "C": 1793
+    "F": 2400,
+    "R": 22120,
+    "G": 16731,
+    "P": 3129,
+    "C": 1794
   },
   "porFonte": {
-    "dcsrod": 4848,
-    "por": 6809,
-    "dlb": 11056,
-    "busca": 12223,
+    "busca": 12247,
+    "dcsrod": 4876,
+    "por": 6810,
+    "dlb": 11060,
     "porrod": 3946,
     "tms": 174,
     "res": 6359,
@@ -74,7 +74,7 @@
     "ntc": 8,
     "inm": 48,
     "cpb": 48,
-    "dnit": 3923,
+    "dnit": 3922,
     "pcj": 26,
     "isv": 51,
     "relatorios": 8250
@@ -191,9 +191,9 @@
     {
       "nome": "RioSP (Nova Dutra)",
       "destaque": false,
-      "total": 870,
+      "total": 872,
       "dups": 57,
-      "faixa": 233
+      "faixa": 235
     },
     {
       "nome": "Autopista Fluminense",
@@ -205,16 +205,16 @@
     {
       "nome": "Autopista Litoral Sul",
       "destaque": false,
-      "total": 1545,
+      "total": 1547,
       "dups": 29,
-      "faixa": 868
+      "faixa": 870
     },
     {
       "nome": "Autopista Planalto Sul",
       "destaque": false,
-      "total": 629,
+      "total": 630,
       "dups": 7,
-      "faixa": 157
+      "faixa": 158
     },
     {
       "nome": "Autopista Régis Bittencourt",
@@ -268,16 +268,16 @@
     {
       "nome": "Ecovias Capixaba (Eco101)",
       "destaque": false,
-      "total": 634,
+      "total": 635,
       "dups": 26,
-      "faixa": 130
+      "faixa": 131
     },
     {
       "nome": "Ecovias Minas Goiás (Eco050)",
       "destaque": false,
-      "total": 481,
+      "total": 482,
       "dups": 41,
-      "faixa": 104
+      "faixa": 105
     },
     {
       "nome": "Ecovias Ponte (Ecoponte)",
@@ -338,7 +338,7 @@
     {
       "nome": "PR Vias",
       "destaque": false,
-      "total": 169,
+      "total": 170,
       "dups": 30,
       "faixa": 92
     },
@@ -352,7 +352,7 @@
     {
       "nome": "EPR Litoral Pioneiro",
       "destaque": false,
-      "total": 321,
+      "total": 324,
       "dups": 48,
       "faixa": 74
     },
@@ -380,7 +380,7 @@
     {
       "nome": "Nova 364",
       "destaque": false,
-      "total": 66,
+      "total": 69,
       "dups": 1,
       "faixa": 20
     },
@@ -449,7 +449,7 @@
     }
   ],
   "totalDups": 1064,
-  "totalFaixa": 6235,
+  "totalFaixa": 6242,
   "temas": [
     {
       "id": "desapropriacao",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7847
+      "total": 7871
     },
     {
       "id": "ocupacao-faixa",
@@ -532,7 +532,7 @@
         "readequação de acesso",
         "acesso à rodovia"
       ],
-      "total": 2080
+      "total": 2087
     },
     {
       "id": "publicidade",
@@ -553,7 +553,7 @@
         "placas publicitárias",
         "outdoor"
       ],
-      "total": 148
+      "total": 149
     },
     {
       "id": "receitas",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 4025
+      "total": 3849
     },
     {
       "id": "pedagio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1629
+      "total": 1632
     },
     {
       "id": "penalidades",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 965
+      "total": 966
     },
     {
       "id": "pesagem",
