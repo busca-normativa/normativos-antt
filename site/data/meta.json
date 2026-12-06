@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-05T19:43:53.713Z",
-  "ultimaColetaCompleta": "2026-11-15T18:28:45.854Z",
-  "modo": "incremental",
-  "duracaoSegundos": 3155,
-  "total": 44860,
+  "atualizadoEm": "2026-12-06T20:01:43.251Z",
+  "ultimaColetaCompleta": "2026-12-06T20:01:43.251Z",
+  "modo": "completo",
+  "duracaoSegundos": 4303,
+  "total": 44846,
   "porTipo": {
     "Resolução": 6450,
     "Deliberação": 11065,
-    "Portaria": 7572,
+    "Portaria": 7571,
     "Voto": 1651,
     "Decisão": 5040,
     "Comunicado": 29,
@@ -25,7 +25,7 @@
     "PT9": 1,
     "Licitação - Concessão": 1,
     "Instrução Normativa Conjunta": 1,
-    "Documento": 2880,
+    "Documento": 2877,
     "Manual": 164,
     "PT7": 1,
     "Instrução de Serviço": 51,
@@ -33,7 +33,7 @@
     "Súmula": 3,
     "Portaria Complementar": 16,
     "Lei": 14,
-    "Norma Técnica": 823,
+    "Norma Técnica": 813,
     "Ofício Circular": 2,
     "Regulamento": 9,
     "Plano de Fiscalização": 4,
@@ -54,15 +54,15 @@
     "Relatório do Verificador (mensal)": 30
   },
   "porSetor": {
-    "R": 22129,
-    "G": 16760,
+    "R": 22127,
+    "G": 16748,
     "F": 2400,
     "P": 3129,
     "C": 1794
   },
   "porFonte": {
     "res": 6360,
-    "busca": 12248,
+    "busca": 12142,
     "dlb": 11065,
     "por": 6812,
     "dcsrod": 4880,
@@ -74,7 +74,7 @@
     "ntc": 8,
     "inm": 48,
     "cpb": 48,
-    "dnit": 3944,
+    "dnit": 3930,
     "pcj": 26,
     "isv": 51,
     "relatorios": 8255
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7850
+      "total": 7845
     },
     {
       "id": "ocupacao-faixa",
@@ -513,7 +513,7 @@
         "uso da faixa de domínio",
         "ocupação da faixa de domínio"
       ],
-      "total": 3773
+      "total": 3772
     },
     {
       "id": "acessos",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3709
+      "total": 3909
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1511
+      "total": 1510
     },
     {
       "id": "reequilibrio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1632
+      "total": 1633
     },
     {
       "id": "penalidades",
@@ -803,8 +803,5 @@
       "total": 217
     }
   ],
-  "erros": [
-    "Ecovias Araguaia https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-araguaia/documentos-de-gestao/processo-de-licitacao/audiencia-publica: fetch failed",
-    "Ecovias Cerrado https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias/lista-de-concessoes/ecovias-do-cerrado/documentos-de-gestao/processo-de-licitacao/audiencia-publica-no-05-2017: fetch failed"
-  ]
+  "erros": []
 }
