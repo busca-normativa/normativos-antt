@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-08T00:42:40.448Z",
+  "atualizadoEm": "2026-12-08T22:51:20.387Z",
   "ultimaColetaCompleta": "2026-12-06T20:01:43.251Z",
   "modo": "incremental",
-  "duracaoSegundos": 2813,
-  "total": 44849,
+  "duracaoSegundos": 3105,
+  "total": 44884,
   "porTipo": {
+    "Voto": 1655,
+    "Comunicado": 33,
+    "Deliberação": 11071,
     "Resolução": 6451,
-    "Deliberação": 11065,
-    "Portaria": 7571,
-    "Voto": 1651,
-    "Decisão": 5042,
-    "Comunicado": 29,
+    "Portaria": 7572,
+    "Decisão": 5059,
     "Aviso": 169,
     "Tomada de Subsídio": 106,
     "Voto Vista": 41,
@@ -25,7 +25,7 @@
     "PT9": 1,
     "Licitação - Concessão": 1,
     "Instrução Normativa Conjunta": 1,
-    "Documento": 2877,
+    "Documento": 2880,
     "Manual": 164,
     "PT7": 1,
     "Instrução de Serviço": 51,
@@ -54,18 +54,18 @@
     "Relatório do Verificador (mensal)": 30
   },
   "porSetor": {
-    "R": 22130,
-    "G": 16748,
-    "F": 2400,
+    "R": 22154,
+    "F": 2402,
+    "G": 16757,
     "P": 3129,
     "C": 1794
   },
   "porFonte": {
+    "busca": 12277,
+    "dlb": 11071,
     "res": 6360,
-    "busca": 12249,
-    "dlb": 11065,
     "por": 6812,
-    "dcsrod": 4882,
+    "dcsrod": 4899,
     "porrod": 3946,
     "tms": 174,
     "reu": 193,
@@ -74,7 +74,7 @@
     "ntc": 8,
     "inm": 48,
     "cpb": 48,
-    "dnit": 3931,
+    "dnit": 3935,
     "pcj": 26,
     "isv": 51,
     "relatorios": 8255
@@ -177,7 +177,7 @@
     {
       "nome": "Nova Rota do Oeste",
       "destaque": false,
-      "total": 824,
+      "total": 826,
       "dups": 67,
       "faixa": 187
     },
@@ -205,9 +205,9 @@
     {
       "nome": "Autopista Litoral Sul",
       "destaque": false,
-      "total": 1550,
+      "total": 1553,
       "dups": 29,
-      "faixa": 871
+      "faixa": 872
     },
     {
       "nome": "Autopista Planalto Sul",
@@ -275,9 +275,9 @@
     {
       "nome": "Ecovias Minas Goiás (Eco050)",
       "destaque": false,
-      "total": 485,
+      "total": 486,
       "dups": 41,
-      "faixa": 105
+      "faixa": 106
     },
     {
       "nome": "Ecovias Ponte (Ecoponte)",
@@ -338,7 +338,7 @@
     {
       "nome": "PR Vias",
       "destaque": false,
-      "total": 171,
+      "total": 173,
       "dups": 30,
       "faixa": 92
     },
@@ -366,9 +366,9 @@
     {
       "nome": "Via Cristais",
       "destaque": false,
-      "total": 101,
+      "total": 103,
       "dups": 7,
-      "faixa": 27
+      "faixa": 29
     },
     {
       "nome": "Way-262",
@@ -415,9 +415,9 @@
     {
       "nome": "Elovias",
       "destaque": false,
-      "total": 39,
+      "total": 40,
       "dups": 1,
-      "faixa": 8
+      "faixa": 9
     },
     {
       "nome": "Rodovia do Aço",
@@ -449,7 +449,7 @@
     }
   ],
   "totalDups": 1064,
-  "totalFaixa": 6244,
+  "totalFaixa": 6249,
   "temas": [
     {
       "id": "desapropriacao",
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1929
+      "total": 1931
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7830
+      "total": 7423
     },
     {
       "id": "ocupacao-faixa",
@@ -513,7 +513,7 @@
         "uso da faixa de domínio",
         "ocupação da faixa de domínio"
       ],
-      "total": 3772
+      "total": 3774
     },
     {
       "id": "acessos",
@@ -532,7 +532,7 @@
         "readequação de acesso",
         "acesso à rodovia"
       ],
-      "total": 2089
+      "total": 2092
     },
     {
       "id": "publicidade",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3937
+      "total": 3831
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1511
+      "total": 1514
     },
     {
       "id": "reequilibrio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1633
+      "total": 1640
     },
     {
       "id": "penalidades",
@@ -684,7 +684,7 @@
         "regularização ambiental",
         "passivo ambiental"
       ],
-      "total": 2096
+      "total": 2097
     },
     {
       "id": "seguranca",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 960
+      "total": 961
     },
     {
       "id": "pesagem",
@@ -752,7 +752,7 @@
         "inventário de bens",
         "desvinculação de bens"
       ],
-      "total": 133
+      "total": 135
     },
     {
       "id": "encerramento",
@@ -786,7 +786,7 @@
       "busca": [
         "verificador independente"
       ],
-      "total": 155
+      "total": 156
     },
     {
       "id": "rcr",
