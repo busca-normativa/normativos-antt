@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-08T22:51:20.387Z",
+  "atualizadoEm": "2026-12-10T01:56:19.357Z",
   "ultimaColetaCompleta": "2026-12-06T20:01:43.251Z",
   "modo": "incremental",
-  "duracaoSegundos": 3105,
-  "total": 44884,
+  "duracaoSegundos": 3326,
+  "total": 44899,
   "porTipo": {
+    "Portaria": 7576,
     "Voto": 1655,
     "Comunicado": 33,
-    "Deliberação": 11071,
+    "Deliberação": 11072,
     "Resolução": 6451,
-    "Portaria": 7572,
-    "Decisão": 5059,
+    "Decisão": 5069,
     "Aviso": 169,
     "Tomada de Subsídio": 106,
     "Voto Vista": 41,
@@ -54,19 +54,19 @@
     "Relatório do Verificador (mensal)": 30
   },
   "porSetor": {
-    "R": 22154,
+    "G": 16761,
+    "R": 22165,
     "F": 2402,
-    "G": 16757,
     "P": 3129,
     "C": 1794
   },
   "porFonte": {
-    "busca": 12277,
-    "dlb": 11071,
+    "por": 6815,
+    "busca": 12287,
+    "dlb": 11072,
     "res": 6360,
-    "por": 6812,
-    "dcsrod": 4899,
-    "porrod": 3946,
+    "dcsrod": 4909,
+    "porrod": 3947,
     "tms": 174,
     "reu": 193,
     "govbr": 506,
@@ -74,7 +74,7 @@
     "ntc": 8,
     "inm": 48,
     "cpb": 48,
-    "dnit": 3935,
+    "dnit": 3936,
     "pcj": 26,
     "isv": 51,
     "relatorios": 8255
@@ -233,7 +233,7 @@
     {
       "nome": "ViaCosteira",
       "destaque": false,
-      "total": 435,
+      "total": 436,
       "dups": 87,
       "faixa": 43
     },
@@ -380,7 +380,7 @@
     {
       "nome": "Nova 364",
       "destaque": false,
-      "total": 72,
+      "total": 73,
       "dups": 1,
       "faixa": 20
     },
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7423
+      "total": 7502
     },
     {
       "id": "ocupacao-faixa",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3831
+      "total": 3713
     },
     {
       "id": "pedagio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1640
+      "total": 1642
     },
     {
       "id": "penalidades",
@@ -803,5 +803,7 @@
       "total": 217
     }
   ],
-  "erros": []
+  "erros": [
+    "DNIT gov.br https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/tipo/resolucoes/2026/resolucao-no-10-2026: fetch failed"
+  ]
 }
