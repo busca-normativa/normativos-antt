@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-11T04:35:31.903Z",
+  "atualizadoEm": "2026-12-12T04:19:32.035Z",
   "ultimaColetaCompleta": "2026-12-06T20:01:43.251Z",
   "modo": "incremental",
-  "duracaoSegundos": 3237,
-  "total": 44905,
+  "duracaoSegundos": 2776,
+  "total": 44928,
   "porTipo": {
-    "Portaria": 7582,
-    "Voto": 1655,
+    "Portaria": 7587,
+    "Decisão": 5083,
+    "Voto": 1659,
     "Comunicado": 33,
     "Deliberação": 11072,
     "Resolução": 6451,
-    "Decisão": 5069,
     "Aviso": 169,
     "Tomada de Subsídio": 106,
     "Voto Vista": 41,
@@ -54,19 +54,19 @@
     "Relatório do Verificador (mensal)": 30
   },
   "porSetor": {
-    "G": 16767,
-    "R": 22165,
-    "F": 2402,
+    "G": 16769,
+    "R": 22184,
+    "F": 2404,
     "P": 3129,
     "C": 1794
   },
   "porFonte": {
-    "por": 6815,
-    "busca": 12288,
+    "por": 6818,
+    "porrod": 3948,
+    "busca": 12309,
+    "dcsrod": 4923,
     "dlb": 11072,
     "res": 6360,
-    "dcsrod": 4909,
-    "porrod": 3947,
     "tms": 174,
     "reu": 193,
     "govbr": 506,
@@ -177,7 +177,7 @@
     {
       "nome": "Nova Rota do Oeste",
       "destaque": false,
-      "total": 826,
+      "total": 827,
       "dups": 67,
       "faixa": 187
     },
@@ -205,7 +205,7 @@
     {
       "nome": "Autopista Litoral Sul",
       "destaque": false,
-      "total": 1553,
+      "total": 1555,
       "dups": 29,
       "faixa": 872
     },
@@ -226,9 +226,9 @@
     {
       "nome": "Autopista Fernão Dias",
       "destaque": false,
-      "total": 586,
+      "total": 587,
       "dups": 19,
-      "faixa": 392
+      "faixa": 393
     },
     {
       "nome": "ViaCosteira",
@@ -291,7 +291,7 @@
       "destaque": false,
       "total": 452,
       "dups": 55,
-      "faixa": 91
+      "faixa": 92
     },
     {
       "nome": "Ecovias do Araguaia",
@@ -303,9 +303,9 @@
     {
       "nome": "Ecovias do Cerrado",
       "destaque": false,
-      "total": 477,
+      "total": 478,
       "dups": 35,
-      "faixa": 88
+      "faixa": 89
     },
     {
       "nome": "Ecovias Sul (Ecosul)",
@@ -324,7 +324,7 @@
     {
       "nome": "Via Araucária",
       "destaque": false,
-      "total": 234,
+      "total": 235,
       "dups": 23,
       "faixa": 108
     },
@@ -345,8 +345,8 @@
     {
       "nome": "EPR Iguaçu",
       "destaque": false,
-      "total": 759,
-      "dups": 11,
+      "total": 761,
+      "dups": 13,
       "faixa": 436
     },
     {
@@ -366,9 +366,9 @@
     {
       "nome": "Via Cristais",
       "destaque": false,
-      "total": 103,
+      "total": 104,
       "dups": 7,
-      "faixa": 29
+      "faixa": 30
     },
     {
       "nome": "Way-262",
@@ -380,8 +380,8 @@
     {
       "nome": "Nova 364",
       "destaque": false,
-      "total": 73,
-      "dups": 1,
+      "total": 74,
+      "dups": 2,
       "faixa": 20
     },
     {
@@ -401,9 +401,9 @@
     {
       "nome": "Rota Sertaneja",
       "destaque": false,
-      "total": 15,
+      "total": 16,
       "dups": 0,
-      "faixa": 4
+      "faixa": 5
     },
     {
       "nome": "Rota Agro",
@@ -448,8 +448,8 @@
       "faixa": 5
     }
   ],
-  "totalDups": 1064,
-  "totalFaixa": 6249,
+  "totalDups": 1067,
+  "totalFaixa": 6254,
   "temas": [
     {
       "id": "desapropriacao",
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1931
+      "total": 1935
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7475
+      "total": 7494
     },
     {
       "id": "ocupacao-faixa",
@@ -513,7 +513,7 @@
         "uso da faixa de domínio",
         "ocupação da faixa de domínio"
       ],
-      "total": 3774
+      "total": 3778
     },
     {
       "id": "acessos",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3762
+      "total": 3767
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1514
+      "total": 1517
     },
     {
       "id": "reequilibrio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1643
+      "total": 1649
     },
     {
       "id": "penalidades",
@@ -666,7 +666,7 @@
         "penalidade de advertência",
         "penalidade de multa"
       ],
-      "total": 1197
+      "total": 1198
     },
     {
       "id": "ambiental",
@@ -684,7 +684,7 @@
         "regularização ambiental",
         "passivo ambiental"
       ],
-      "total": 2098
+      "total": 2099
     },
     {
       "id": "seguranca",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 961
+      "total": 962
     },
     {
       "id": "pesagem",
@@ -735,7 +735,7 @@
         "pontos de parada e descanso",
         "ponto de parada e descanso"
       ],
-      "total": 134
+      "total": 135
     },
     {
       "id": "bens-reversiveis",
@@ -800,7 +800,7 @@
       "busca": [
         "Regulamento das Concessões Rodoviárias"
       ],
-      "total": 218
+      "total": 221
     }
   ],
   "erros": []
