@@ -1,19 +1,19 @@
 {
-  "atualizadoEm": "2026-12-12T04:19:32.035Z",
+  "atualizadoEm": "2026-12-13T02:58:55.827Z",
   "ultimaColetaCompleta": "2026-12-06T20:01:43.251Z",
   "modo": "incremental",
-  "duracaoSegundos": 2776,
-  "total": 44928,
+  "duracaoSegundos": 2997,
+  "total": 44851,
   "porTipo": {
-    "Portaria": 7587,
+    "Portaria": 7585,
     "Decisão": 5083,
-    "Voto": 1659,
+    "Voto": 1588,
     "Comunicado": 33,
     "Deliberação": 11072,
     "Resolução": 6451,
     "Aviso": 169,
     "Tomada de Subsídio": 106,
-    "Voto Vista": 41,
+    "Voto Vista": 37,
     "Reunião Participativa": 130,
     "Leilão / Concessão": 9,
     "Audiência Pública": 229,
@@ -54,16 +54,16 @@
     "Relatório do Verificador (mensal)": 30
   },
   "porSetor": {
-    "G": 16769,
-    "R": 22184,
-    "F": 2404,
+    "G": 16761,
+    "R": 22177,
+    "F": 2342,
     "P": 3129,
-    "C": 1794
+    "C": 1791
   },
   "porFonte": {
     "por": 6818,
     "porrod": 3948,
-    "busca": 12309,
+    "busca": 12232,
     "dcsrod": 4923,
     "dlb": 11072,
     "res": 6360,
@@ -198,7 +198,7 @@
     {
       "nome": "Autopista Fluminense",
       "destaque": false,
-      "total": 725,
+      "total": 724,
       "dups": 29,
       "faixa": 146
     },
@@ -247,7 +247,7 @@
     {
       "nome": "Concer",
       "destaque": false,
-      "total": 1000,
+      "total": 999,
       "dups": 0,
       "faixa": 219
     },
@@ -352,7 +352,7 @@
     {
       "nome": "EPR Litoral Pioneiro",
       "destaque": false,
-      "total": 327,
+      "total": 326,
       "dups": 48,
       "faixa": 74
     },
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7494
+      "total": 7465
     },
     {
       "id": "ocupacao-faixa",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3767
+      "total": 3707
     },
     {
       "id": "pedagio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1649
+      "total": 1648
     },
     {
       "id": "penalidades",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 962
+      "total": 961
     },
     {
       "id": "pesagem",
