@@ -1,13 +1,14 @@
 {
-  "atualizadoEm": "2026-12-14T03:19:01.748Z",
+  "atualizadoEm": "2026-12-15T08:33:04.673Z",
   "ultimaColetaCompleta": "2026-12-14T03:19:01.748Z",
-  "modo": "completo",
-  "duracaoSegundos": 4249,
-  "total": 44849,
+  "modo": "incremental",
+  "duracaoSegundos": 2523,
+  "total": 44878,
   "porTipo": {
-    "Portaria": 7585,
-    "Decisão": 5082,
-    "Voto": 1588,
+    "Instrução Normativa": 64,
+    "Decisão": 5115,
+    "Portaria": 7580,
+    "Voto": 1590,
     "Comunicado": 33,
     "Deliberação": 11072,
     "Resolução": 6451,
@@ -19,13 +20,12 @@
     "Audiência Pública": 229,
     "DPS": 5,
     "Nota Técnica": 8,
-    "Instrução Normativa": 63,
     "Consulta Pública": 35,
     "Portaria Conjunta": 26,
     "PT9": 1,
     "Licitação - Concessão": 1,
     "Instrução Normativa Conjunta": 1,
-    "Documento": 2880,
+    "Documento": 2878,
     "Manual": 164,
     "PT7": 1,
     "Instrução de Serviço": 51,
@@ -54,17 +54,18 @@
     "Relatório do Verificador (mensal)": 29
   },
   "porSetor": {
-    "G": 16761,
-    "R": 22175,
+    "G": 16756,
+    "R": 22209,
     "F": 2342,
     "P": 3129,
     "C": 1791
   },
   "porFonte": {
+    "inm": 49,
+    "dcsrod": 4955,
     "por": 6818,
     "porrod": 3948,
-    "busca": 12114,
-    "dcsrod": 4922,
+    "busca": 12231,
     "dlb": 11072,
     "res": 6360,
     "tms": 174,
@@ -72,9 +73,8 @@
     "govbr": 506,
     "aud": 229,
     "ntc": 8,
-    "inm": 48,
     "cpb": 48,
-    "dnit": 3942,
+    "dnit": 3935,
     "pcj": 26,
     "isv": 51,
     "relatorios": 8254
@@ -177,9 +177,9 @@
     {
       "nome": "Nova Rota do Oeste",
       "destaque": false,
-      "total": 827,
+      "total": 831,
       "dups": 67,
-      "faixa": 187
+      "faixa": 190
     },
     {
       "nome": "Motiva Pantanal (MSVia)",
@@ -198,9 +198,9 @@
     {
       "nome": "Autopista Fluminense",
       "destaque": false,
-      "total": 724,
+      "total": 725,
       "dups": 29,
-      "faixa": 146
+      "faixa": 147
     },
     {
       "nome": "Autopista Litoral Sul",
@@ -275,9 +275,9 @@
     {
       "nome": "Ecovias Minas Goiás (Eco050)",
       "destaque": false,
-      "total": 486,
+      "total": 487,
       "dups": 41,
-      "faixa": 106
+      "faixa": 107
     },
     {
       "nome": "Ecovias Ponte (Ecoponte)",
@@ -317,15 +317,15 @@
     {
       "nome": "Transbrasiliana",
       "destaque": false,
-      "total": 624,
+      "total": 626,
       "dups": 18,
-      "faixa": 152
+      "faixa": 154
     },
     {
       "nome": "Via Araucária",
       "destaque": false,
-      "total": 235,
-      "dups": 23,
+      "total": 236,
+      "dups": 24,
       "faixa": 108
     },
     {
@@ -345,9 +345,9 @@
     {
       "nome": "EPR Iguaçu",
       "destaque": false,
-      "total": 761,
+      "total": 763,
       "dups": 13,
-      "faixa": 436
+      "faixa": 438
     },
     {
       "nome": "EPR Litoral Pioneiro",
@@ -380,7 +380,7 @@
     {
       "nome": "Nova 364",
       "destaque": false,
-      "total": 74,
+      "total": 75,
       "dups": 2,
       "faixa": 20
     },
@@ -401,9 +401,9 @@
     {
       "nome": "Rota Sertaneja",
       "destaque": false,
-      "total": 16,
+      "total": 17,
       "dups": 0,
-      "faixa": 5
+      "faixa": 6
     },
     {
       "nome": "Rota Agro",
@@ -448,8 +448,8 @@
       "faixa": 5
     }
   ],
-  "totalDups": 1067,
-  "totalFaixa": 6254,
+  "totalDups": 1069,
+  "totalFaixa": 6264,
   "temas": [
     {
       "id": "desapropriacao",
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1935
+      "total": 1937
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7481
+      "total": 7492
     },
     {
       "id": "ocupacao-faixa",
@@ -513,7 +513,7 @@
         "uso da faixa de domínio",
         "ocupação da faixa de domínio"
       ],
-      "total": 3778
+      "total": 3785
     },
     {
       "id": "acessos",
@@ -553,7 +553,7 @@
         "placas publicitárias",
         "outdoor"
       ],
-      "total": 149
+      "total": 150
     },
     {
       "id": "receitas",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3550
+      "total": 4045
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1517
+      "total": 1519
     },
     {
       "id": "reequilibrio",
@@ -684,7 +684,7 @@
         "regularização ambiental",
         "passivo ambiental"
       ],
-      "total": 2099
+      "total": 2100
     },
     {
       "id": "seguranca",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 961
+      "total": 960
     },
     {
       "id": "pesagem",
@@ -800,7 +800,7 @@
       "busca": [
         "Regulamento das Concessões Rodoviárias"
       ],
-      "total": 221
+      "total": 222
     }
   ],
   "erros": []
