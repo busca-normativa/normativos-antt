@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-16T05:32:41.636Z",
+  "atualizadoEm": "2026-12-16T20:53:07.914Z",
   "ultimaColetaCompleta": "2026-12-14T03:19:01.748Z",
   "modo": "incremental",
-  "duracaoSegundos": 2627,
-  "total": 44894,
+  "duracaoSegundos": 3224,
+  "total": 45016,
   "porTipo": {
-    "Decisão": 5122,
-    "Voto": 1592,
-    "Deliberação": 11074,
-    "Instrução Normativa": 64,
-    "Portaria": 7581,
+    "Decisão": 5127,
+    "Voto": 1593,
+    "Deliberação": 11075,
+    "Portaria": 7583,
+    "Instrução Normativa": 68,
     "Comunicado": 33,
     "Resolução": 6451,
     "Aviso": 169,
@@ -38,46 +38,46 @@
     "Regulamento": 9,
     "Plano de Fiscalização": 4,
     "Recomendação": 1,
-    "Termo de arrolamento": 223,
-    "Relatório Financeiro": 352,
-    "Relatório de Obras": 2669,
-    "Relatório de Monitoração": 1306,
+    "Termo de arrolamento": 225,
+    "Relatório Financeiro": 369,
+    "Relatório de Obras": 2689,
+    "Relatório de Monitoração": 1326,
     "Relatório do Verificador": 19,
-    "Licenciamento ambiental": 394,
+    "Licenciamento ambiental": 414,
     "Contrato e anexos (PER)": 186,
-    "Reuniões": 214,
-    "Relatório de Concessão": 46,
-    "Planejamento de obras": 820,
-    "Revisões e reajustes": 1797,
-    "Pesquisa e desenvolvimento (RDT)": 46,
+    "Reuniões": 219,
+    "Relatório de Concessão": 47,
+    "Planejamento de obras": 835,
+    "Revisões e reajustes": 1799,
+    "Pesquisa e desenvolvimento (RDT)": 53,
     "Processo de licitação": 154,
     "Relatório do Verificador (mensal)": 29
   },
   "porSetor": {
-    "R": 22222,
-    "G": 16757,
-    "F": 2344,
+    "R": 22337,
+    "G": 16764,
+    "F": 2345,
     "P": 3129,
     "C": 1791
   },
   "porFonte": {
-    "dcsrod": 4960,
-    "busca": 12241,
-    "dlb": 11074,
-    "inm": 49,
-    "por": 6818,
+    "dcsrod": 4965,
+    "busca": 12251,
+    "dlb": 11075,
+    "por": 6820,
+    "inm": 53,
     "porrod": 3948,
+    "govbr": 508,
     "res": 6360,
     "tms": 174,
     "reu": 193,
-    "govbr": 506,
     "aud": 229,
     "ntc": 8,
     "cpb": 48,
     "dnit": 3939,
     "pcj": 26,
     "isv": 51,
-    "relatorios": 8255
+    "relatorios": 8364
   },
   "fontes": [
     {
@@ -352,7 +352,7 @@
     {
       "nome": "EPR Litoral Pioneiro",
       "destaque": false,
-      "total": 328,
+      "total": 330,
       "dups": 48,
       "faixa": 74
     },
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7461
+      "total": 7534
     },
     {
       "id": "ocupacao-faixa",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3671
+      "total": 3974
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1519
+      "total": 1522
     },
     {
       "id": "reequilibrio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1652
+      "total": 1656
     },
     {
       "id": "penalidades",
@@ -666,7 +666,7 @@
         "penalidade de advertência",
         "penalidade de multa"
       ],
-      "total": 1198
+      "total": 1201
     },
     {
       "id": "ambiental",
@@ -684,7 +684,7 @@
         "regularização ambiental",
         "passivo ambiental"
       ],
-      "total": 2100
+      "total": 2120
     },
     {
       "id": "seguranca",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 961
+      "total": 969
     },
     {
       "id": "pesagem",
@@ -720,7 +720,7 @@
         "posto de pesagem",
         "postos de pesagem"
       ],
-      "total": 275
+      "total": 277
     },
     {
       "id": "ppd",
