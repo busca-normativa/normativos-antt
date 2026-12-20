@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-19T16:22:23.693Z",
+  "atualizadoEm": "2026-12-20T16:02:38.053Z",
   "ultimaColetaCompleta": "2026-12-14T03:19:01.748Z",
-  "modo": "incremental",
-  "duracaoSegundos": 3015,
+  "modo": "completo",
+  "duracaoSegundos": 927,
   "total": 45078,
   "porTipo": {
     "Voto": 1599,
@@ -61,7 +61,7 @@
     "C": 1791
   },
   "porFonte": {
-    "busca": 12297,
+    "busca": 12206,
     "res": 6362,
     "dlb": 11097,
     "dcsrod": 4995,
@@ -69,13 +69,13 @@
     "inm": 53,
     "ntc": 9,
     "porrod": 3948,
-    "govbr": 508,
     "tms": 174,
     "reu": 193,
     "aud": 229,
     "cpb": 48,
     "dnit": 3936,
     "pcj": 26,
+    "govbr": 389,
     "isv": 51,
     "relatorios": 8367
   },
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7549
+      "total": 7506
     },
     {
       "id": "ocupacao-faixa",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3782
+      "total": 3920
     },
     {
       "id": "pedagio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1668
+      "total": 1666
     },
     {
       "id": "penalidades",
@@ -803,5 +803,13 @@
       "total": 226
     }
   ],
-  "erros": []
+  "erros": [
+    "gov.br https://www.gov.br/antt/pt-br/assuntos/rodovias/normativos-de-rodovias: fetch failed",
+    "DNIT gov.br https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/tipo: fetch failed",
+    "DNIT gov.br https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/decreto-10-139-2019-revisaco/revogadas: fetch failed",
+    "DNIT gov.br https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio: fetch failed",
+    "DNIT gov.br https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-manuais: fetch failed",
+    "DNIT gov.br https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-normas: fetch failed",
+    "relatórios: fetch failed"
+  ]
 }
