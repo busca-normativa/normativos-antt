@@ -1,14 +1,14 @@
 {
-  "atualizadoEm": "2026-12-21T20:04:58.603Z",
+  "atualizadoEm": "2026-12-22T18:47:01.283Z",
   "ultimaColetaCompleta": "2026-12-14T03:19:01.748Z",
   "modo": "incremental",
-  "duracaoSegundos": 710,
-  "total": 45087,
+  "duracaoSegundos": 4146,
+  "total": 45092,
   "porTipo": {
+    "Deliberação": 11098,
     "Voto": 1605,
     "Resolução": 6453,
-    "Deliberação": 11097,
-    "Decisão": 5160,
+    "Decisão": 5164,
     "Portaria": 7583,
     "Instrução Normativa": 68,
     "Ofício Circular": 3,
@@ -54,28 +54,28 @@
     "Relatório do Verificador (mensal)": 29
   },
   "porSetor": {
-    "R": 22400,
+    "G": 16770,
+    "R": 22404,
     "P": 3131,
-    "G": 16769,
     "F": 2347,
     "C": 1791
   },
   "porFonte": {
-    "busca": 12267,
+    "dlb": 11098,
+    "busca": 12296,
     "res": 6362,
-    "dlb": 11097,
-    "dcsrod": 4998,
+    "dcsrod": 5002,
     "por": 6820,
     "inm": 53,
     "ntc": 9,
     "porrod": 3948,
+    "govbr": 508,
     "tms": 174,
     "reu": 193,
     "aud": 229,
     "cpb": 48,
     "dnit": 3936,
     "pcj": 26,
-    "govbr": 389,
     "isv": 51,
     "relatorios": 8367
   },
@@ -352,9 +352,9 @@
     {
       "nome": "EPR Litoral Pioneiro",
       "destaque": false,
-      "total": 335,
+      "total": 336,
       "dups": 50,
-      "faixa": 74
+      "faixa": 75
     },
     {
       "nome": "EPR Via Mineira",
@@ -449,7 +449,7 @@
     }
   ],
   "totalDups": 1072,
-  "totalFaixa": 6275,
+  "totalFaixa": 6276,
   "temas": [
     {
       "id": "desapropriacao",
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1941
+      "total": 1940
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7551
+      "total": 7497
     },
     {
       "id": "ocupacao-faixa",
@@ -513,7 +513,7 @@
         "uso da faixa de domínio",
         "ocupação da faixa de domínio"
       ],
-      "total": 3793
+      "total": 3794
     },
     {
       "id": "acessos",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3640
+      "total": 3931
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1537
+      "total": 1538
     },
     {
       "id": "reequilibrio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1670
+      "total": 1672
     },
     {
       "id": "penalidades",
@@ -803,13 +803,5 @@
       "total": 227
     }
   ],
-  "erros": [
-    "gov.br https://www.gov.br/antt/pt-br/assuntos/rodovias/normativos-de-rodovias: fetch failed",
-    "DNIT gov.br https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/tipo: fetch failed",
-    "DNIT gov.br https://www.gov.br/dnit/pt-br/central-de-conteudos/atos-normativos/decreto-10-139-2019-revisaco/revogadas: fetch failed",
-    "DNIT gov.br https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio: fetch failed",
-    "DNIT gov.br https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-manuais: fetch failed",
-    "DNIT gov.br https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-normas: fetch failed",
-    "relatórios: fetch failed"
-  ]
+  "erros": []
 }
