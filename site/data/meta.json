@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-22T18:47:01.283Z",
+  "atualizadoEm": "2026-12-23T18:21:48.165Z",
   "ultimaColetaCompleta": "2026-12-14T03:19:01.748Z",
   "modo": "incremental",
-  "duracaoSegundos": 4146,
-  "total": 45092,
+  "duracaoSegundos": 3188,
+  "total": 45117,
   "porTipo": {
-    "Deliberação": 11098,
+    "Portaria": 7585,
+    "Deliberação": 11114,
     "Voto": 1605,
     "Resolução": 6453,
-    "Decisão": 5164,
-    "Portaria": 7583,
+    "Decisão": 5169,
     "Instrução Normativa": 68,
     "Ofício Circular": 3,
     "Nota Técnica": 9,
@@ -40,7 +40,7 @@
     "Recomendação": 1,
     "Termo de arrolamento": 225,
     "Relatório Financeiro": 369,
-    "Relatório de Obras": 2689,
+    "Relatório de Obras": 2691,
     "Relatório de Monitoração": 1326,
     "Relatório do Verificador": 19,
     "Licenciamento ambiental": 415,
@@ -54,21 +54,21 @@
     "Relatório do Verificador (mensal)": 29
   },
   "porSetor": {
-    "G": 16770,
-    "R": 22404,
-    "P": 3131,
-    "F": 2347,
-    "C": 1791
+    "G": 16777,
+    "C": 1792,
+    "F": 2351,
+    "R": 22418,
+    "P": 3131
   },
   "porFonte": {
-    "dlb": 11098,
-    "busca": 12296,
+    "por": 6822,
+    "dlb": 11114,
+    "busca": 12302,
     "res": 6362,
-    "dcsrod": 5002,
-    "por": 6820,
+    "dcsrod": 5007,
+    "porrod": 3949,
     "inm": 53,
     "ntc": 9,
-    "porrod": 3948,
     "govbr": 508,
     "tms": 174,
     "reu": 193,
@@ -77,7 +77,7 @@
     "dnit": 3936,
     "pcj": 26,
     "isv": 51,
-    "relatorios": 8367
+    "relatorios": 8369
   },
   "fontes": [
     {
@@ -233,7 +233,7 @@
     {
       "nome": "ViaCosteira",
       "destaque": false,
-      "total": 437,
+      "total": 439,
       "dups": 87,
       "faixa": 43
     },
@@ -289,7 +289,7 @@
     {
       "nome": "Ecovias Rio Minas",
       "destaque": false,
-      "total": 452,
+      "total": 453,
       "dups": 55,
       "faixa": 92
     },
@@ -303,7 +303,7 @@
     {
       "nome": "Ecovias do Cerrado",
       "destaque": false,
-      "total": 478,
+      "total": 479,
       "dups": 35,
       "faixa": 90
     },
@@ -345,14 +345,14 @@
     {
       "nome": "EPR Iguaçu",
       "destaque": false,
-      "total": 764,
+      "total": 765,
       "dups": 13,
-      "faixa": 438
+      "faixa": 439
     },
     {
       "nome": "EPR Litoral Pioneiro",
       "destaque": false,
-      "total": 336,
+      "total": 337,
       "dups": 50,
       "faixa": 75
     },
@@ -387,21 +387,21 @@
     {
       "nome": "Nova 381",
       "destaque": false,
-      "total": 115,
+      "total": 116,
       "dups": 3,
       "faixa": 16
     },
     {
       "nome": "Rota Verde Goiás",
       "destaque": false,
-      "total": 51,
+      "total": 52,
       "dups": 0,
-      "faixa": 15
+      "faixa": 16
     },
     {
       "nome": "Rota Sertaneja",
       "destaque": false,
-      "total": 18,
+      "total": 19,
       "dups": 0,
       "faixa": 7
     },
@@ -449,7 +449,7 @@
     }
   ],
   "totalDups": 1072,
-  "totalFaixa": 6276,
+  "totalFaixa": 6278,
   "temas": [
     {
       "id": "desapropriacao",
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1940
+      "total": 1941
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7497
+      "total": 7462
     },
     {
       "id": "ocupacao-faixa",
@@ -532,7 +532,7 @@
         "readequação de acesso",
         "acesso à rodovia"
       ],
-      "total": 2094
+      "total": 2096
     },
     {
       "id": "publicidade",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3931
+      "total": 3704
     },
     {
       "id": "pedagio",
@@ -627,7 +627,7 @@
         "free flow",
         "livre passagem"
       ],
-      "total": 1538
+      "total": 1539
     },
     {
       "id": "reequilibrio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1672
+      "total": 1673
     },
     {
       "id": "penalidades",
@@ -752,7 +752,7 @@
         "inventário de bens",
         "desvinculação de bens"
       ],
-      "total": 135
+      "total": 136
     },
     {
       "id": "encerramento",
@@ -786,7 +786,7 @@
       "busca": [
         "verificador independente"
       ],
-      "total": 158
+      "total": 159
     },
     {
       "id": "rcr",
