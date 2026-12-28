@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-27T18:24:22.545Z",
+  "atualizadoEm": "2026-12-28T21:52:21.144Z",
   "ultimaColetaCompleta": "2026-12-27T18:24:22.545Z",
-  "modo": "completo",
-  "duracaoSegundos": 4811,
-  "total": 45440,
+  "modo": "incremental",
+  "duracaoSegundos": 3261,
+  "total": 45467,
   "porTipo": {
-    "Portaria": 7585,
+    "Portaria": 7584,
     "Deliberação": 11114,
-    "Voto": 1612,
+    "Voto": 1616,
+    "Decisão": 5198,
     "Resolução": 6453,
-    "Decisão": 5174,
     "Instrução Normativa": 68,
     "Ofício Circular": 3,
     "Nota Técnica": 9,
@@ -57,15 +57,15 @@
     "G": 16784,
     "C": 1792,
     "F": 2353,
-    "R": 22732,
+    "R": 22759,
     "P": 3131
   },
   "porFonte": {
     "por": 6822,
     "dlb": 11114,
-    "busca": 12227,
+    "busca": 12298,
+    "dcsrod": 5036,
     "res": 6362,
-    "dcsrod": 5012,
     "porrod": 3949,
     "inm": 53,
     "ntc": 9,
@@ -184,8 +184,8 @@
     {
       "nome": "Motiva Pantanal (MSVia)",
       "destaque": false,
-      "total": 592,
-      "dups": 27,
+      "total": 593,
+      "dups": 28,
       "faixa": 218
     },
     {
@@ -205,9 +205,9 @@
     {
       "nome": "Autopista Litoral Sul",
       "destaque": false,
-      "total": 1556,
+      "total": 1557,
       "dups": 29,
-      "faixa": 872
+      "faixa": 873
     },
     {
       "nome": "Autopista Planalto Sul",
@@ -233,7 +233,7 @@
     {
       "nome": "ViaCosteira",
       "destaque": false,
-      "total": 437,
+      "total": 438,
       "dups": 87,
       "faixa": 43
     },
@@ -268,7 +268,7 @@
     {
       "nome": "Ecovias Capixaba (Eco101)",
       "destaque": false,
-      "total": 636,
+      "total": 637,
       "dups": 26,
       "faixa": 132
     },
@@ -296,7 +296,7 @@
     {
       "nome": "Ecovias do Araguaia",
       "destaque": false,
-      "total": 399,
+      "total": 400,
       "dups": 18,
       "faixa": 51
     },
@@ -331,9 +331,9 @@
     {
       "nome": "ViaSul",
       "destaque": false,
-      "total": 540,
+      "total": 541,
       "dups": 64,
-      "faixa": 66
+      "faixa": 67
     },
     {
       "nome": "PR Vias",
@@ -345,8 +345,8 @@
     {
       "nome": "EPR Iguaçu",
       "destaque": false,
-      "total": 784,
-      "dups": 13,
+      "total": 788,
+      "dups": 17,
       "faixa": 439
     },
     {
@@ -373,9 +373,9 @@
     {
       "nome": "Way-262",
       "destaque": false,
-      "total": 71,
+      "total": 74,
       "dups": 0,
-      "faixa": 11
+      "faixa": 14
     },
     {
       "nome": "Nova 364",
@@ -387,15 +387,15 @@
     {
       "nome": "Nova 381",
       "destaque": false,
-      "total": 122,
+      "total": 123,
       "dups": 3,
-      "faixa": 16
+      "faixa": 17
     },
     {
       "nome": "Rota Verde Goiás",
       "destaque": false,
-      "total": 52,
-      "dups": 0,
+      "total": 53,
+      "dups": 1,
       "faixa": 16
     },
     {
@@ -448,8 +448,8 @@
       "faixa": 6
     }
   ],
-  "totalDups": 1073,
-  "totalFaixa": 6281,
+  "totalDups": 1079,
+  "totalFaixa": 6287,
   "temas": [
     {
       "id": "desapropriacao",
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1942
+      "total": 1948
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7484
+      "total": 7509
     },
     {
       "id": "ocupacao-faixa",
@@ -513,7 +513,7 @@
         "uso da faixa de domínio",
         "ocupação da faixa de domínio"
       ],
-      "total": 3794
+      "total": 3798
     },
     {
       "id": "acessos",
@@ -532,7 +532,7 @@
         "readequação de acesso",
         "acesso à rodovia"
       ],
-      "total": 2097
+      "total": 2098
     },
     {
       "id": "publicidade",
@@ -553,7 +553,7 @@
         "placas publicitárias",
         "outdoor"
       ],
-      "total": 153
+      "total": 155
     },
     {
       "id": "receitas",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3922
+      "total": 3882
     },
     {
       "id": "pedagio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1677
+      "total": 1679
     },
     {
       "id": "penalidades",
@@ -720,7 +720,7 @@
         "posto de pesagem",
         "postos de pesagem"
       ],
-      "total": 278
+      "total": 279
     },
     {
       "id": "ppd",
@@ -735,7 +735,7 @@
         "pontos de parada e descanso",
         "ponto de parada e descanso"
       ],
-      "total": 136
+      "total": 137
     },
     {
       "id": "bens-reversiveis",
@@ -786,7 +786,7 @@
       "busca": [
         "verificador independente"
       ],
-      "total": 162
+      "total": 163
     },
     {
       "id": "rcr",
@@ -800,7 +800,7 @@
       "busca": [
         "Regulamento das Concessões Rodoviárias"
       ],
-      "total": 229
+      "total": 231
     }
   ],
   "erros": []
