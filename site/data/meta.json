@@ -1,14 +1,14 @@
 {
-  "atualizadoEm": "2026-12-28T21:52:21.144Z",
+  "atualizadoEm": "2026-12-29T19:00:15.955Z",
   "ultimaColetaCompleta": "2026-12-27T18:24:22.545Z",
   "modo": "incremental",
-  "duracaoSegundos": 3261,
-  "total": 45467,
+  "duracaoSegundos": 2904,
+  "total": 45549,
   "porTipo": {
-    "Portaria": 7584,
-    "Deliberação": 11114,
-    "Voto": 1616,
-    "Decisão": 5198,
+    "Deliberação": 11116,
+    "Portaria": 7587,
+    "Decisão": 5206,
+    "Voto": 1682,
     "Resolução": 6453,
     "Instrução Normativa": 68,
     "Ofício Circular": 3,
@@ -16,7 +16,7 @@
     "Comunicado": 33,
     "Aviso": 169,
     "Tomada de Subsídio": 106,
-    "Voto Vista": 37,
+    "Voto Vista": 41,
     "Reunião Participativa": 130,
     "Leilão / Concessão": 9,
     "Audiência Pública": 229,
@@ -36,7 +36,7 @@
     "Lei": 14,
     "Norma Técnica": 813,
     "Regulamento": 9,
-    "Plano de Fiscalização": 5,
+    "Plano de Fiscalização": 4,
     "Recomendação": 1,
     "Termo de arrolamento": 225,
     "Relatório Financeiro": 369,
@@ -54,17 +54,17 @@
     "Relatório do Verificador (mensal)": 31
   },
   "porSetor": {
-    "G": 16784,
-    "C": 1792,
-    "F": 2353,
-    "R": 22759,
+    "G": 16790,
+    "R": 22773,
+    "C": 1794,
+    "F": 2415,
     "P": 3131
   },
   "porFonte": {
+    "dlb": 11116,
     "por": 6822,
-    "dlb": 11114,
-    "busca": 12298,
-    "dcsrod": 5036,
+    "dcsrod": 5044,
+    "busca": 12414,
     "res": 6362,
     "porrod": 3949,
     "inm": 53,
@@ -198,7 +198,7 @@
     {
       "nome": "Autopista Fluminense",
       "destaque": false,
-      "total": 726,
+      "total": 727,
       "dups": 29,
       "faixa": 147
     },
@@ -247,7 +247,7 @@
     {
       "nome": "Concer",
       "destaque": false,
-      "total": 999,
+      "total": 1000,
       "dups": 0,
       "faixa": 219
     },
@@ -352,7 +352,7 @@
     {
       "nome": "EPR Litoral Pioneiro",
       "destaque": false,
-      "total": 341,
+      "total": 342,
       "dups": 50,
       "faixa": 75
     },
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7509
+      "total": 7992
     },
     {
       "id": "ocupacao-faixa",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3882
+      "total": 3874
     },
     {
       "id": "pedagio",
@@ -646,7 +646,7 @@
         "revisão extraordinária",
         "revisão quinquenal"
       ],
-      "total": 1679
+      "total": 1681
     },
     {
       "id": "penalidades",
@@ -684,7 +684,7 @@
         "regularização ambiental",
         "passivo ambiental"
       ],
-      "total": 2128
+      "total": 2018
     },
     {
       "id": "seguranca",
@@ -702,7 +702,7 @@
         "sinalização de obras",
         "dispositivos de contenção"
       ],
-      "total": 992
+      "total": 993
     },
     {
       "id": "pesagem",
