@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-29T19:00:15.955Z",
+  "atualizadoEm": "2026-12-30T21:57:42.895Z",
   "ultimaColetaCompleta": "2026-12-27T18:24:22.545Z",
   "modo": "incremental",
-  "duracaoSegundos": 2904,
-  "total": 45549,
+  "duracaoSegundos": 3191,
+  "total": 45553,
   "porTipo": {
     "Deliberação": 11116,
-    "Portaria": 7587,
-    "Decisão": 5206,
+    "Portaria": 7589,
+    "Decisão": 5208,
     "Voto": 1682,
     "Resolução": 6453,
     "Instrução Normativa": 68,
@@ -54,17 +54,17 @@
     "Relatório do Verificador (mensal)": 31
   },
   "porSetor": {
-    "G": 16790,
-    "R": 22773,
+    "G": 16791,
+    "R": 22776,
     "C": 1794,
-    "F": 2415,
+    "F": 2416,
     "P": 3131
   },
   "porFonte": {
     "dlb": 11116,
-    "por": 6822,
-    "dcsrod": 5044,
-    "busca": 12414,
+    "por": 6824,
+    "dcsrod": 5046,
+    "busca": 12449,
     "res": 6362,
     "porrod": 3949,
     "inm": 53,
@@ -448,7 +448,7 @@
       "faixa": 6
     }
   ],
-  "totalDups": 1079,
+  "totalDups": 1080,
   "totalFaixa": 6287,
   "temas": [
     {
@@ -471,7 +471,7 @@
         "servidão administrativa",
         "imissão na posse"
       ],
-      "total": 1948
+      "total": 1949
     },
     {
       "id": "faixa-dominio",
@@ -489,7 +489,7 @@
         "non aedificandi",
         "área não edificável"
       ],
-      "total": 7992
+      "total": 7926
     },
     {
       "id": "ocupacao-faixa",
@@ -607,7 +607,7 @@
         "obras de ampliação de capacidade",
         "anteprojeto"
       ],
-      "total": 3874
+      "total": 3722
     },
     {
       "id": "pedagio",
@@ -684,7 +684,7 @@
         "regularização ambiental",
         "passivo ambiental"
       ],
-      "total": 2018
+      "total": 2131
     },
     {
       "id": "seguranca",
@@ -735,7 +735,7 @@
         "pontos de parada e descanso",
         "ponto de parada e descanso"
       ],
-      "total": 137
+      "total": 138
     },
     {
       "id": "bens-reversiveis",
